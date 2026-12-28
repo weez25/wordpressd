@@ -13,7 +13,8 @@ RUN apk add --no-cache lighttpd php85 php85-fpm \
   php85-mbstring \
   php85-openssl \
   php85-xml \
-  php85-zip
+  php85-zip \
+  php85-iconv
 
 ADD lighttpd.conf /etc/lighttpd/lighttpd.conf
 RUN mkdir -p /var/lib/lighttpd/cache/compress
