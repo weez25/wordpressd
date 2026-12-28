@@ -33,6 +33,5 @@ RUN cp /var/www/localhost/htdocs/wordpress/wp-config-sample.php /var/www/localho
 RUN chown lighttpd:lighttpd /var/www/localhost/htdocs/wordpress/wp-config.php
 
 ADD entrypoint.sh /usr/local/bin/entrypoint.sh
-RUN chmod +x /usr/local/bin/entrypoint.sh
 
 ENTRYPOINT ["/usr/local/bin/entrypoint.sh"]
